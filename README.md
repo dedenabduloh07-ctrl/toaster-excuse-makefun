@@ -14,4 +14,4 @@ python3 main.py
 
 Standard library only, deterministic, no network.
 
-Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
+Entered in the [make.fun bounty](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076).
